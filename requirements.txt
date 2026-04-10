@@ -1,0 +1,13 @@
+tensorflow==2.16.1; python_version < "3.13"
+tf-nightly>=2.22.0.dev; python_version >= "3.13"
+tensorflow-model-optimization==0.8.0
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.5
+opencv-python>=4.10.0.84
+matplotlib>=3.9
+nibabel>=5.2
+pydicom>=2.4
+albumentations>=1.4.10
+PyYAML>=6.0
+tqdm>=4.66

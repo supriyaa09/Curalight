@@ -1,0 +1,26 @@
+project:
+  name: Curalight
+  seed: 42
+
+paths:
+  train_csv: data/splits/train.csv
+  val_csv: data/splits/val.csv
+  test_csv: data/splits/test.csv
+  image_root: data/raw/kaggle_pancreas_seg/images
+  output_dir: outputs
+
+model:
+  input_size: 224
+  classes: 2
+  backbone: MobileNetV3Small
+  learning_rate: 0.0003
+  batch_size: 16
+  epochs: 20
+
+train:
+  class_weights: true
+  use_mixed_precision: false
+
+export:
+  tflite_name: model_int8.tflite
+  representative_samples: 100
